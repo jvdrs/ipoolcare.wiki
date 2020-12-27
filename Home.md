@@ -4,8 +4,8 @@
 
 [Azure IOT Hub](#azure-iot-hub)
 
-##[Documentação Oficial da Microsoft](#documentacao-oficial-microsoft)  
+[##Documentação Oficial da Microsoft](#documentacao-oficial-microsoft)  
 
-##[SDK para C#](#sdk-para-csharp)
+[##SDK para C#](#sdk-para-csharp)
 
-##[Arquitetura de Referência](#sdk-para-csharp)
+[##Arquitetura de Referência](#sdk-para-csharp)
