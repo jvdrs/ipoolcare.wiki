@@ -1,10 +1,10 @@
 ##### Table of Contents  
 
-[Introdução](#Introdução)  
+[Introdução](#introducao)  
 
-[Introdução](#Azure IOT Hub)
+[Azure IOT Hub](#azure-iot-hub)
 
-[Documentação Oficial da Microsoft](##Documentação Oficial da Microsoft)  
+[Documentação Oficial da Microsoft](##documentacao-oficial-microsoft)  
 
 [SDK para C#](##SDK para C#)
 
